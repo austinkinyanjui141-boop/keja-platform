@@ -1,0 +1,22 @@
+name = "keja-platform"
+main = "worker/index.ts"
+compatibility_date = "2026-02-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "keja-db"
+database_id = "68166c9e-0377-43cf-8865-2568bfe039e7"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "keja-images"
+
+[vars]
+APP_ENV = "production"
